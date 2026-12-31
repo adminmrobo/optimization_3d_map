@@ -485,7 +485,8 @@ table.lim-tbl td,table.lim-tbl th{padding:4px 10px;text-align:right}
   </div>
   <div class="assume"><b>本步骤的假设</b> 曲线没有断开，也没有尖锐地折起，是光滑的。在尖点（例如 |x| 的顶点）切线不唯一，因此无法求导。</div>
 
-  <h3 id="s12">1.2 斜率 = “边际” —— 再多做一个所增加的量</h3>
+  <!-- mvt:box --><div class="mvt-box" style="border:1px solid #c9d8e3;border-left:4px solid #2f6f8f;background:#fff;border-radius:8px;padding:10px 14px;margin:14px 0;font-size:15px"><b>有没有与平均速度恰好相等的瞬间？</b>若自行车的位置是 s(t) = t²，从 t = 1 到 3 由1移动到9，平均速度是4。在 t = 2 时，瞬时速度 2t 也恰好是4。没有断开或折角的平滑运动，至少有一次这样的瞬间。这叫作<b>中值定理</b>。 <a href="https://adminmrobo.github.io/adminmrobo-lhopital_lab/mean_value_theorem.zh.html">详细了解中值定理 →</a></div><!-- /mvt:box -->
+<h3 id="s12">1.2 斜率 = “边际” —— 再多做一个所增加的量</h3>
   <div class="easy"><details class="ez-why" open><summary>为什么用这种方法</summary><ol><li>问题：“再烤一盘，成本会增加多少？”想提前知道。</li><li>前一方法的局限：真的一盘一盘多烤、一笔一笔对账，又慢又贵。</li><li><b>本方法的解法：用成本曲线的切线斜率（导数 C′）来估算“再多一盘”。经济学称之为边际成本。</b></li></ol><p class="ez-easy"><b>简单说</b> “末尾多一个”的数值，就是那一点的斜率。</p></details><div class="ez-math"><div class="ez-t">让不擅长公式的助手代为提问</div><div class="ez-q"><img data-mood="asst_shock" alt="" aria-hidden="true"><p>C(Q + 1) − C(Q) 和 C′(Q) 为什么不一样？两者不都是“再多一盘”吗？</p></div><p><b>用中学数学来看</b> 就是 1.1 的割线与切线的故事。C(Q + 1) − C(Q) 是间隔为 1 的割线斜率，C′(Q) 则是把间隔无限缩小到 0 后的切线斜率。</p><table class="ez-tb"><thead><tr><th>算式片段</th><th>读法</th></tr></thead><tbody><tr><td>C(Q)</td><td>烤 Q 盘时的总成本（千元）</td></tr><tr><td>C(Q + 1) − C(Q)</td><td>实际再多烤一盘所增加的成本</td></tr><tr><td>C′(Q) = MC</td><td>该点的切线斜率 = 边际成本</td></tr></tbody></table><p><b>用数字试一试</b> 8 盘时 C(8) = 130.4，C(9) = 142.8，所以再多一盘 = 12.4。切线斜率 C′(8) = 10.4。曲线越来越陡，所以“再多一盘”的增量稍大。</p><div class="ez-q ez-c"><img data-mood="asst_spark" alt="" aria-hidden="true"><p>边际成本是“下一盘价钱”的很好近似呢。</p></div></div></div>
   <div class="pair">
     <div><div class="tl">用日常来比喻</div>面包店今天烤了 8 盘。“再多烤一盘，成本会增加多少？”这个问题的答案，在经济学中叫<b>边际成本</b>。“边际（marginal）”就是“末尾多一个”的意思。</div>
