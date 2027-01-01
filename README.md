@@ -299,7 +299,7 @@ Planning document: `plan/optimization_first_step_outline_v3.md`, cover prompts: 
 以坐标轴表示权重、以高度表示误差的 3D 地图，是观看模型优化的研究室解说。也包含为初学微分者准备的入门三篇**「优化入门」**（⓪ 人工智能模型中的优化 → ① 你喜欢微分吗？ → ② 从工厂到人工智能）。遵循研究室技能 ai-lab-explainer v1.14（"白天的研究室"，白色背景）。由博士、助手小哈鲁、果蝇研究员、算盘宝与实习生西娅、茉雅主持。
 
 - 网站：https://adminmrobo.github.io/optimization_3d_map/index.zh.html
-- 作者 安相善（M-Robo 公司 CEO） · [作者简介](https://adminmrobo.github.io/who_am_i/who_am_i.html)
+- 作者 Ahn Sangsun（M-Robo 公司 CEO） · [作者简介](https://adminmrobo.github.io/who_am_i/who_am_i.html)
 
 | 篇 | 文件 | 内容 | 对决 |
 |---|---|---|---|
@@ -340,7 +340,7 @@ Planning document: `plan/optimization_first_step_outline_v3.md`, cover prompts: 
 - 第39集·第43集说明文字中的数字，经运行视频中的代码确认可复现（第2篇定理的验证框）。页面中的实验是用相同思路新写的代码，因此数字略有不同。
 - 论文：Dauphin 等（2014）、Li 等（2018）、Rumelhart·Hinton·Williams（1986）、Goodfellow·Bengio·Courville（2016）、Goyal 等（2017）、He 等（2016）、Ioffe·Szegedy（2015）、Polyak（1964）、Kingma·Ba（2015）、Song·Ermon（2019）、Gonzalez·Woods（2018）、Knott（1911）。入门篇：Leibniz（1684）、Bussotti（2003）、Lemaréchal（2012）、Hoerl·Kennard（1970）、Flux（1894）·HET website、微积分历史资料（Il Giardino di Archimede、Wikipedia）。
 - 用户提供资料（信息图·视频）的原帖地址与发布日期尚未收到，故标注为"未确认"。
-- 角色名称、设定与插图未经版权持有人安尚善许可，不得使用。
+- 角色名称、设定与插图未经版权持有人 Ahn Sangsun 许可，不得使用。
 
 ## 文件夹
 
@@ -444,7 +444,7 @@ Planning document: `plan/optimization_first_step_outline_v3.md`, cover prompts: 
 重みを座標軸に、誤差を高さにした3D地図の上でモデル最適化を見る研究室の解説です。微分が初めての方のための入門3編「最適化はじめの一歩」(⓪ 人工知能モデルでの最適化 → ① もしかして…微分がお好きですか? → ② 工場から人工知能まで)もあります。研究室スキル ai-lab-explainer v1.14(「昼の研究室」、白background)に従います。博士・助手のハル、ショウジョウバエ研究員、アバボットと、インターンのシア・モアが進行します。
 
 - サイト: https://adminmrobo.github.io/optimization_3d_map/index.ja.html
-- 執筆 安相善((株)M-Robo 代表)・[著者紹介](https://adminmrobo.github.io/who_am_i/who_am_i.html)
+- 執筆 Ahn Sangsun((株)M-Robo 代表)・[著者紹介](https://adminmrobo.github.io/who_am_i/who_am_i.html)
 
 | 編 | ファイル | 内容 | 対決 |
 |---|---|---|---|
@@ -485,7 +485,7 @@ Planning document: `plan/optimization_first_step_outline_v3.md`, cover prompts: 
 - 第39話・第43話の説明文の数値は、動画内のコードを移して実行し、そのまま再現されることを確認しました(第2編の定理の検証ボックス)。ページの実験は同じ発想で新しく書いたコードなので、数値は少し違います。
 - 論文: Dauphin ほか(2014)、Li ほか(2018)、Rumelhart・Hinton・Williams(1986)、Goodfellow・Bengio・Courville(2016)、Goyal ほか(2017)、He ほか(2016)、Ioffe・Szegedy(2015)、Polyak(1964)、Kingma・Ba(2015)、Song・Ermon(2019)、Gonzalez・Woods(2018)、Knott(1911)。はじめの一歩編: Leibniz(1684)、Bussotti(2003)、Lemaréchal(2012)、Hoerl・Kennard(1970)、Flux(1894)・HET website、微積分の歴史資料(Il Giardino di Archimede、Wikipedia)。
 - ユーザー提供資料(インフォグラフィック・動画)の元の投稿アドレス・投稿日は、まだ受け取れていないため「未確認」と記しました。
-- キャラクター名・設定・絵は著作権者の安相善の許可なく使用できません。
+- キャラクター名・設定・絵は著作権者の Ahn Sangsun の許可なく使用できません。
 
 ## フォルダ
 
@@ -734,7 +734,7 @@ Reja hujjati: `plan/最適化の第一歩_構成案_v3.md`, muqova ko‘rsatmasi
 Комментарии лаборатории: оптимизация модели на 3D-карте, где веса — оси, а ошибка — высота. Есть также вводная серия **«Первый шаг к оптимизации»** для тех, кто впервые видит производные: ⓪ Оптимизация в моделях ИИ → ① А вы любите производные? → ② От фабрики до ИИ. Следует стилю ai-lab-explainer v1.14 («дневная лаборатория», белый фон). Ведут доктор, помощник Хару, исследователь-дрозофила, АбаБот и стажёры Сия и Моа.
 
 - Сайт: https://adminmrobo.github.io/optimization_3d_map/index.ru.html
-- Автор: Ан Санъсун (генеральный директор M-Robo) · [Об авторе](https://adminmrobo.github.io/who_am_i/who_am_i.html)
+- Автор: Ahn Sangsun (генеральный директор M-Robo) · [Об авторе](https://adminmrobo.github.io/who_am_i/who_am_i.html)
 
 | часть | Файлы | Содержание | Поединок |
 |---|---|---|---|
